@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arquitectura de Computadoras - Reporte</title>
+    <link rel="stylesheet" href="pro.css">
+</head>
+
+<body>
+    <div class="grid-container">
+
+        <header>
+            <h1>ARQUITECTUTRA DE COMPUTADORAS</h1>
+            <h2>REPORTE</h2>
+            <p>Josafath Daniel Lozano Gaspar</p>
+        </header>
+
+        <nav>
+            
+            <ul>
+                <h3><i>Indice</i></h3>
+                <li><a href="#practica1">Practica 1</a></li>
+                <li><a href="#practica2">Practica 2</a></li>
+                <li><a href="#practica3">Practica 3</a></li>
+                <li><a href="#practica4">Practica 4</a></li>
+                <li><a href="#procesadores">Actividades de los Procesadores</a></li>
+                <li><a href="#diseño">Diseño de Equipos</a></li>
+                <li><a href="#cotizacion">Cotizacion de Equipos</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <!--PRACTICA 1-->
+            <section id="practica1">
+                <h2><span class="coloracion">1: Desensablado y Reconocimiento de Componentes</span> </h2>
+            <ul>
+                <h3><i>Subindice</i></h3>
+                <li><a href="#p1_1">Introduccion</a></li>
+                <li><a href="#p1_2">Descripcion General del Sistema</a></li>
+                <li><a href="#p1_3">Componentes Identificados y sus Caracteristicas Tecnicas</a></li>
+              <ul>
+                <li><a href="#3.1">Disco Duro</a></li>
+                <li><a href="#3.2">Memoria RAM</a></li>
+                <li><a href="#3.3">Fuente de poder</a></li>
+                <li><a href="#3.4">Procesador</a></li>
+                <li><a href="#3.5">Placa madre</a></li>
+              </ul>
+                <li><a href="#p1_4">Actividades Realizadas durante la Practica</a></li>
+                <li><a href="#p1_5">Observaciones</a></li>
+            </ul><hr>
+
+                <section id="p1_1">
+                    <h3><i>1.Introduccion</i></h3>
+                    <p>El objetivo de esta práctica fue abrir una computadora, identificar los componentes
+                    principales, limpiarlos con aire comprimido y volver a ensamblar el equipo.
+                    Este proceso permite familiarizarse con la arquitectura física de un equipo de cómputo:
+                    gabinete, placa madre, fuente, discos, memorias, etc.</p>
+                </section><hr>
+
+                <section id="p1_2">
+                 <h3><i>2.Descripcion General del Sistema</i></h3>
+                 <ul>
+                   <li>Gabinete: marca Lanix.</li> 
+                   <li>Cantidad de ranuras de memoria: 2 slots (DIMM).</li>
+                   <li>Ranuras de expansión: se observó “3 PCI”.</li>
+                   <li>Poseía lector de discos ópticos (CD/DVD) conectado al bus de datos
+                      correspondiente.</li>
+                 </ul><br>
+                 <img src="1.jpg" alt="img1">
+                </section><hr>
+
+                <section id="p1_3">
+                 <h3><i>3.Componentes Identificados y sus Caracteristicas Tecnicas</i></h3>
+                 <section id="3.1">
+                 <h4><i>3.1 Disco Duro: Western Digital WD200EB-00BHF0</i></h4>
+                 <ul>
+                   <li>Marca/Línea: Western Digital, serie Protegé (modelo WD200EB).</li> 
+                   <li>Capacidad: <b>20 GB</b>.</li>
+                   <li>Interfaz: IDE / ATA-100.</li>
+                   <li>Velocidad de giro: 5,400 RPM.</li>
+                   <li>Cache: 2 MB.</li>
+                   <li>Tiempo promedio de búsqueda: ~12.8 ms.</li><br>
+                   <img src="2.jpg" alt="img2"><br>
+                   <li>Es un disco antiguo, de baja capacidad de máquinas de principios de los 2000. En la
+                    práctica, ya no es útil para almacenamiento serio, pero sirve para prácticas.</li>
+                 </ul>
+                </section>
+
+                <section id="3.2">
+                 <h4><i>3.2 Memoria RAM: Kingston KVR333X64C25/256</i></h4>
+                  <ul>
+                    <li>KIngston es la marca.</li>
+                    <li>“KVR333” sugiere que es DDR que opera a 333 MHz (PC-2700).</li>
+                    <li>“256” indica que es un módulo de 256 MB (o 256 Mb? pero más probable 256MB).</li>
+                    <li>Dado el tipo de placa madre (soporte DDR hasta 333).</li>
+                    <br><img src="3.jpg" alt="img3"><br>
+                    <li>Actualmente Equipos con memorias RAM de este tipo empiezan a ser
+                    obsoletas, los sistemas operativos actuales y los programas básicos no se dan
+                    abasto ni con su capacidad ni sus velocidades para un uso más demandante</li>
+                    </ul>
+                  </section>
+
+                <section id="3.3">
+                    <h4><i>3.3 Fuente de poder: generica de 420W,modelo LPJ2-23</i></h4>
+                    <ul>
+                       <li>“420 W” indica su capacidad nominal — aunque con fuentes genéricas antiguas,
+                        esa cifra puede no ser realista bajo carga.</li>
+                       <li>Se observó al menos el ventilador, cables de alimentación hacia placa madre, disco
+                        y unidades ópticas.</li>
+                       <br><img src="4.jpg" alt="img4"><br>
+                       <li>Aunque hay equipos que podrían utilizarla, utilizar un modelo más reciente sería lo ideal.</li>
+                    </ul>
+                </section>
+                      
+                <section id="3.4">
+                     <h4><i>3.4 Procesador: Intel Celeron 2.40 GHz</i></h4>
+                     <ul>
+                       <li>La placa madre Intel D845EPI es compatible con procesadores Intel Celeron o
+                       Pentium 4 en socket 478.</li>
+                       <li>Por tanto, es plausible que haya sido un Celeron en socket 478 corriendo a 2.40
+                       GHz, aunque esto es un poco alto para los Celeron comunes de esa época.</li>
+                       <li>Podría tratarse de un Pentium 4 modificado o un Celeron revisionado;</li>
+                       <br><img src="5.jpg" alt="img5"><br>
+                       <li>Se trata de un procesador ya algo viejo, sus capacidades se ven limitadas por el
+                        nuevo software pero definitivamente puede seguir siendo utilizado en
+                        dispositivos muy básicos con sistemas especializados en tareas especificas y no
+                        tanto para el uso del publico en general..</li>
+                    </ul>
+                </section>
+
+                <section id="3.5">
+                    <h4><i>3.5 Placa madre: Intel Desktop Board D845EPI/D845GVSR</i></h4>
+                    <ul>
+                        <li>diseño micro-ATX, dimensiones ~ 9.2 x 8.2 pulgadas.</li>
+                        <li>Chipset: Intel 845E / 845GV</li>
+                        <li>Soporta procesadores Intel Pentium 4 / Celeron en socket 478.</li>
+                        <li>Memoria: DDR SDRAM, frecuencias compatibles: DDR-200, DDR-266, DDR333.</li>
+                        <li>Máximo de memoria: hasta 2 GB (con dos módulos).</li>
+                        <li>Slots: 2 DIMM de memoria.</li>
+                        <li>Ranuras de expansión: típicamente ranuras PCI (no PCIe modernas).</li>
+                        <li>Controlador de almacenamiento: soporte ATA/100 (IDE).</li>
+                        <li>Video integrado en algunas versiones (Intel Extreme Graphics, si aplica).</li>
+                        <li>Red integrada: Ethernet 100 Mbps (controladora Intel) en muchas variantes.</li>
+                        <li>Audio integrado: Controladora AC'97 o similar</li>
+                        <br><img src="6.jpg" alt="img6"><br>
+                        <li>Muchas de las entradas para dispositivos han cambiado a lo largo del tiempo,
+                        debido a su incompatibilidad con hardware más nuevo es que queda atrás en las
+                        posibles opciones de compra al armar un dispositivo moderno</li>
+                    </ul>
+                  </section>
+                </section><hr>
+
+                <section id="p1_4">
+                    <h3><i>4. Actividades Realizadas durante la Practica</i></h3>
+                    <ol>
+                        <li>Abtir el gabinete con cuidado, removiendo tornillos y paneles.</li>
+                        <li>Identificar visualmente cada componente (placa madre, disco, memoria, fuente).</li>
+                        <li>Extraer componentes: memoria, disco, ventilador / disipador del procesador, cables
+                         de alimentación, unidad óptica.</li>
+                        <li>Limpieza con aire comprimido: se sopló el polvo del gabinete, de ventiladores,
+                        disipador, ranuras, fuente de poder.</li>
+                        <li>Ensamblaje de nuevo en el orden correcto, conectando todas las interfaces (IDE,
+                        energía).</li>
+                        <li>No se encendio el equipo</li>
+                    </ol>
+                </section><hr>
+
+                <section id="p1_5">
+                    <h3><i>5. Observaciones</i></h3>
+                    <ul>
+                        <li>Al limpiar, notamos mucha acumulación de polvo especialmente en ventiladores y
+                        disipadores.</li>
+                        <li>Al reencontrar conexiones (IDE, power, botones del gabinete) se debe tener cuidado
+                        con voltajes y polaridad</li>
+                        <li>No pudimos confirmar con certeza el modelo exacto del procesador más allá de
+                        “Celeron 2.40 GHz”</li>
+                        <li>La antigüedad de los componentes hace que muchos ya sean obsoletos, pero son
+                        muy útiles para aprendizaje.</li>
+                    </ul>
+                </section>
+            </section><hr>
+
+            <!--PRACTICA 2-->
+            <section id="practica2">
+              <h2><span class="coloracion">Practica 2: Procesadores de Computadora</span></h2>
+               <ul>
+                <h3><i>Subindice</i></h3>
+                <li><a href="#p2_1">Introduccion</a></li>
+                <li><a href="#p2_2">Intel Pentium Dual-Core E2140</a></li>
+                <li><a href="#p2_3">Intel Pentium III 8000EB/256/133/L7V</a></li>
+                <li><a href="#p2_4">Intel Pentium 4-3.0 GHz</a></li>
+                <li><a href="#p2_5">Intel Xenon 3.20 GHz DP.0 GHz(SL8P5)</a></li>
+                <li><a href="#p2_6">AMD Sempron SDA3000AIO2BX (Sempron 3000+)</a></li>
+                <li><a href="#p2_7">CPU con pines de abajo (tipo PGA, pin Grid Array)</a></li>
+                <li><a href="#p2_8">CPU sin pines (tipo LGA, Land Grid Array)</a></li>
+                <li><a href="#p2_9">Procesadores Analizados</a></li>
+             </ul><hr>
+              <section id="p2_1">
+                    <h3><i>1.Introduccion</i></h3>
+                    <p>En la práctica se realizó el retiro de distintos procesadores de placas madre de
+                    laboratorio, con el propósito de analizarlos físicamente, comparar sus características
+                    técnicas y comprender sus diferencias. Además, se revisó la correcta instalación de los
+                    procesadores en sus sockets y se investigaron sus especificaciones para documentarlas en
+                    este reporte.</p>
+                    <br><img src="7.jpg" alt="img7"><br>
+              </section><hr>
+
+              <section id="p2_2">
+                  <h3><i>Intel Pentium Dual-Core E2140</i></h3> 
+                  <ul>
+                    <li>Modelo común: E2140 (Pentium Dual-Core)</li>
+                    <li>Frecuencia: 1.60 GHz</li>
+                    <li>Núcleos / threads: 2 núcleos / 2 hilos</li>
+                    <li>Caché L2: 1 MB (compartida)</li>
+                    <li>Socket: LGA 775.</li>
+                    <li>Litografía: 65 nm</li>
+                    <li>Lanzamiento: Q2 2007 (ej.: 3 de junio de 2007).</li>
+                  </ul>
+                  <br><img src="8.jpg" alt="img8"><br>
+              </section><hr>
+              
+              <section id="p2_3">
+                  <h3><i>Intel Pentium III 8000EB/256/133/L7V</i></h3>
+                  <ul>
+                    <li>Modelo: Pentium III 800EB</li>
+                    <li>Socket370.</li>
+                    <li>Frecuencia: 800 MHz.</li>
+                    <li>Caché L2: 256 KB.</li>
+                  </ul>
+                  <br><img src="9.jpg" alt="img9"><br>
+            </section><hr>
+
+            <section id="p2_4">
+                  <h3><i>Intel Pentium 4-3 GHz</i></h3>
+                  <ul>
+                    <li>Modelo típico: Pentium 4 530</li>
+                    <li>Frecuencia: 3.0 GHz.</li>
+                    <li>Núcleos / hilos: 1 núcleo / 2 hilos (tenía Hyper-Threading).</li>
+                    <li>Caché L2:</li>
+                    <ul>
+                      <li>Northwood (2002-2003): 512 KB.</li>
+                    </ul>
+                    <li>Socket:</li>
+                    <ul>
+                      <li>Northwood → Socket 478.</li>
+                    </ul>
+                  <li>Lanzamiento:</li>
+                    <ul>
+                      <li>El Pentium 4 3.06 GHz (Northwood) fue lanzado en noviembre de
+                      2002, famoso por ser el primero con Hyper-Threading.
+                      </li>
+                    </ul>
+                  </ul>
+                  <br><img src="10.jpg" alt="img10"><br>
+              </section><hr>
+
+              <section id="p2_5">
+                  <h3><i>Intel Xenon 3.20 GHz DP.0 GHz(SL8P5)</i></h3>
+                  <ul>
+                    <li>Modelo: Xeon 3.20 GHz DP (DP = dual processor, para placas con 2 sockets).</li>
+                    <li>Núcleos: 1 (pero soporta Hyper-Threading, 2 hilos).</li>
+                    <li>Frecuencia: 3.20 GHz.</li>
+                    <li>Caché L2: 2 MB.</li>
+                    <li>Socket: mPGA604.</li>
+                    <li>Lanzamiento: Q1 2005.</li>
+                  </ul>
+                  <br><img src="11.jpg" alt="img11"><br>
+            </section><hr>
+
+            <section id="p2_6">
+                  <h3><i>AMD Sempron SDA3000AIO2BX (Sempron 3000+)</i></h3>
+                  <ul>
+                    <li>Modelo/O.P.N.: SDA3000AIO2BX → Sempron 3000+</li>
+                    <li>Frecuencia real: 1.8 GHz (AMD lo marca como “3000+” — índice de
+                    rendimiento).</li>
+                    <li>L2 cache: típicamente 128 KB.</li>
+                    <li>Socket: Socket 754 (según la OPN y sufijos).</li>
+                    <li>Lanzamiento: la línea Sempron empezó en 2004; las variantes para Socket 754
+                    (Sempron 3000+) se colocan entre 2004-2005</li>
+                  </ul>
+                  <br><img src="12.jpg" alt="img12"><br>
+            </section><hr>
+
+          
+            <section id="p2_7">
+                  <h3><i>CPU con pines de abajo (tipo PGA, pin Grid Array)</i></h3>
+                  <ul>
+                    <li>El procesador trae los pines dorados en la parte de abajo.</li>
+                    <li>Se inserta en un socket que solo tiene orificios.</li>
+                    <li>Ejemplo: AMD Sempron 3000+ (Socket 754), Pentium III (Socket 370).</li>
+                    <li>Ventaja: el socket es más barato de fabricar.</li>
+                    <li>Desventaja: los pines son frágiles</li>
+                  </ul>
+                  <br><img src="13.jpg" alt="img13"><br>
+            </section><hr>
+          
+            
+            <section id="p2_8">
+                  <h3><i>CPU sin pines (tipo LGA, Land Grid Array)</i></h3>
+                  <ul>
+                    <li>El procesador tiene solo “pads” o contactos planos de cobre.</li>
+                    <li>Los pines ahora están en el socket de la tarjeta madre.</li>
+                    <li>Ejemplo: Pentium Dual-Core E2140 (LGA 775), muchos Xeon, los Intel
+                    modernos.</li>
+                    <li>Ventaja: el CPU es más resistente físicamente (difícil que se arruine al
+                    manipularlo).</li>
+                    <li>Desventaja: si se doblan los pines del socket, la placa madre queda frita</li>
+                  </ul>
+                  <br><img src="14.jpg" alt="img14"><br>
+            </section><hr>
+
+
+            <section id="p2_9">
+            <table border="1" class="tabla">
+            <tr>
+              <th colspan="6">Procesadores Analizados</th>
+            </tr> 
+            <tr>
+            <th>Modelo</th>
+            <th>Año</th>
+            <th>Frecuencia</th>
+            <th>Nucleos/Hilos</th>
+            <th>Cache L2</th>
+            <th>Socket</th>
+            </tr>
+            <tr>
+            <td>Intel Pentium DualCore E2140</td>
+            <td>2007</td>
+            <td>1.60 GHz</td>
+            <td>2/2</td>
+            <td>1 MG</td>
+            <td>LGA 775</td>
+            </tr>
+            <tr>
+            <td>Intel Pentium III800EB</td>
+            <td>1999-2000</td>
+            <td>800 MHz</td>
+            <td>1/1</td>
+            <td>256 KB</td>
+            <td>Slot 1/Socket 370</td>       
+            </tr>
+            <tr>
+            <td>AMD Sempron 3000+(SDA3000AIO2BX)</td>
+            <td>2004-2005</td>
+            <td>1.80 GHz</td>
+            <td>1/1</td>
+            <td>128 KB</td>
+            <td>Socket 754</td>
+            </tr>
+            <tr>
+            <td>Intel Pentium 4 (3.0GHz, Northwood)</td>
+            <td>2002</td>
+            <td>3.0 GHz</td>
+            <td>1/2</td>
+            <td>512 KB</td>
+            <td>Socket 478</td>   
+            </tr>
+            <tr>
+            <td>Intel Xeon 3.20GHz DP (SL8P5)</td>
+            <td>2005</td>
+            <td>3.20 GHz</td>
+            <td>1/2</td>
+            <td>2 MB</td>
+            <td>mPGA604</td>    
+            </tr>
+            </table>   
+         </section>
+        </section><hr>
+
+           <!--PRACTICA 3-->
+            <section id="practica3">
+                <h2><span class="coloracion">Practica 3: Desensamble y Reensamblaje de un Equipo de Computo</span></h2>
+                <ul>
+                  <h3><i>Subindice</i></h3>
+                  <li><a href="#p3_1">Componentes revisados</a></li>
+                  <li><a href="#p3_2">Proceso</a></li>
+                  <li><a href="#p3_3">Conclusion</a></li>
+                </ul><hr>
+                <section id="p3_1">
+                  <h3><i>Componentes revisados</i></h3>
+                  <p>Memoria RAM: 1 módulo DDR4 de 16 GB, modelo HMA82GU6JJR8N-VK, 2Rx8 PC4-
+                  2666V-UB1-11.</p>
+                  <br><img src="15.jpg" alt="img15"><br>
+                  <p>Almacenamiento: SSD WD Green de 1 TB</p>
+                  <br><img src="16.jpg" alt="img16"><br>
+                </section><hr>
+                <section id="p3_2">
+                  <h3><i>Proceso</i></h3>
+                  <p>Se abrió el equipo, se retiraron los módulos correspondientes (RAM y SSD) y posteriormente se
+                  reinstalaron. El profesor estuvo supervisando de cerca en todo momento.
+                  La parte más complicada fue el gabinete, cuyo diseño dificultaba el acceso, y algunos cables que
+                  no recordaba exactamente dónde iban, pero se resolvió revisando conexiones.</p>
+                  <br><img src="17.jpg" alt="img17"><br>
+                </section><hr>
+                <section id="p3_3">
+                  <h3><i>Conclusion</i></h3>
+                  <p>Se abrió el equipo, se retiraron los módulos correspondientes (RAM y SSD) y posteriormente se
+                  reinstalaron. El profesor estuvo supervisando de cerca en todo momento.<br>
+                  La parte más complicada fue el gabinete, cuyo diseño dificultaba el acceso, y algunos cables que
+                  no recordaba exactamente dónde iban, pero se resolvió revisando conexiones.</p>
+                  <br><img src="18.jpg" alt="img17"><br>
+                </section>
+            </section><hr>
+
+
+            <!--PRACTICA 4-->
+            <section id="practica4">
+                <h2><span class="coloracion">Practica 4: Arquitectura de Computadoras</span></h2>
+                <ul>
+                  <h3><i>Subindice</i></h3>
+                  <li><a href="#p4_1">Introduccion</a></li>
+                  <li><a href="#p4_2">Componentes y características</a></li>
+                </ul><hr>
+              <section id="p4_1">
+                <h3><i>Introduccion</i></h3>
+                <p>En esta práctica desarmamos una PC funcional, quitando todos los
+                componentes excepto la tarjeta gráfica y el procesador. Dejamos el gabinete
+                limpio y luego lo volvimos a armar. Lo más complicado fue recordar los
+                cables de la fuente, y también olvidé apretar el disipador, pero todo terminó
+                funcionando perfecto.</p>
+                <br><img src="19.jpg" alt="img19"><br>
+              </section><hr>
+              <section id="p4_2">
+                 <h3><i>Componentes y caracteristicas</i></h3>
+                 <h4><i>TP-Link 150Mbps Wireless PCI Express Adapter (TL-WN781ND)</i></h4>
+                 <img src="20.jpg" alt="img20">
+                 <ul>
+                  <li>Velocidad inalambrica de hasta 150 Mbps.</li>
+                  <li>Interfaz PCI Express x1.</li>
+                  <li>Antena desmontable en banda de 2.4 GHz.</li>
+                 </ul>
+                 <h4><i>Fuente de poder HP DPS-500AB-32 A (80 Plus Gold)</i></h4>
+                 <img src="21.jpg" alt="img21">
+                 <ul>
+                  <li>Potencia de 500W.</li>
+                  <li>Certificacion 80 Plus Gold.</li>
+                  <li>Voltaje de netrada 100-240 V.</li>
+                 </ul>
+                 <h4><i>M.2 WD PC SN520 NVMe 512 GB</i></h4>
+                 <img src="22.jpg" alt="img22">
+                 <ul>
+                  <li>Lecturas de hasta 1700 MB/s.</li>
+                  <li>Interfaz NVMe de bajo consumo.</li>
+                  <li>Memoria 3D NAND</li>
+                 </ul>
+                 <h4><i>SSD WD Green 1TB SATA</i></h4>
+                 <img src="23.jpg" alt="img23">
+                 <ul>
+                  <li>Lecturas de hasta 545 MB/s.</li>
+                  <li>Interfaz SARA III.</li>
+                  <li>Bajo consumo energetico.</li>
+                 </ul>
+                 <h4><i>Placa madre HP 20130</i></h4>
+                 <img src="24.jpg" alt="img24">
+                 <ul>
+                  <li>Modelo OEM usado por HP.</li>
+                  <li>Compatible con componentes basicos del equipo.</li>
+                  <li>Incluye puertos SATA, PCIe y slots de RAM según configuración.</li>
+                 </ul>
+                 </section>
+            </section><hr>
+            
+            <!--Act. Procesadores-->
+            <section id="procesadores">
+            <h2><span class="coloracion">Actividad de los Procesadores</span></h2> 
+            <h3><i>Selección de CPUs para diseño de 6 PCs (3 gamas)</i></h3>
+            <p>10 procesadores Intel y 10 procesadores AMD. Cada entrada incluye especificaciones clave
+            (núcleos/hilos, frecuencia base/boost, cache, TDP/Power, socket y generación). Usa esto como
+            base para diseñar equipos y evitar cuellos de botella.</p><hr>
+
+            <h3><i>Intel Core i3-12100</i></h3>
+            <p><b>Cores / Threads:</b> 4 / 8<br>
+            <b>Base / Max Boost:</b> 3.30 GHz / 4.30 GHz<br>
+            <b>Cache:</b> 12 MB L3<br>
+            <b>TDP / Power:</b> 60 W base / 89 W MTP<br>
+            <b>Socket:</b> LGA 1700<br>
+            <b>Generación:</b> 12th Gen (Alder Lake)</p>
+            <hr>
+            <h3><i>Intel Core i3-13100</i></h3>
+            <p><b>Cores / Threads:</b> 4 / 8<br>
+            <b>Base / Max Boost:</b> 3.40 GHz / 4.50 GHz<br>
+            <b>Cache:</b> 12 MB L3<br>
+            <b>TDP / Power:</b> 60 W base / 110 W MTP<br>
+            <b>Socket:</b> LGA 1700<br>
+            <b>Generación:</b> 13th Gen</p>
+            <hr>
+            <h3><i>Intel Core i5-12400</i></h3>
+            <p><b>Cores / Threads:</b> 6 / 12<br>
+            <b>Base / Max Boost:</b> 2.50 GHz / 4.40 GHz<br>
+            <b>Cache:</b> 18 MB L3<br>
+            <b>TDP / Power:</b> 65 W base / 117 W MTP<br>
+            <b>Socket:</b> LGA 1700<br>
+            <b>Generación:</b> 12th Gen</p>
+            <hr>
+            <h3><i>Intel Core i5-13400</i></h3>
+            <p><b>Cores / Threads:</b> 10(6p+4E) / 16<br>
+            <b>Base / Max Boost:</b> P:2.35 GHz / Max4.60 GHz<br>
+            <b>Cache:</b> 20 MB L3<br>
+            <b>TDP / Power:</b> 65 W base / 148 W MTP<br>
+            <b>Socket:</b> LGA 1700<br>
+            <b>Generación:</b> 13th Gen</p>
+            <hr>
+            <h3><i>Intel Core i5-13600k</i></h3>
+            <p><b>Cores / Threads:</b> 14(6p+8E) / 20<br>
+            <b>Base / Max Boost:</b> P:3.50 GHz / Max5.10 GHz<br>
+            <b>Cache:</b> 24 MB L3<br>
+            <b>TDP / Power:</b> 125 W base / 181 W MTP<br>
+            <b>Socket:</b> LGA 1700<br>
+            <b>Generación:</b> 13th Gen</p>
+            <hr>
+            <h3><i>Intel Core i7-12700k</i></h3>
+            <p><b>Cores / Threads:</b> 12(8p+4E) / 20<br>
+            <b>Base / Max Boost:</b> P:3.50 GHz / Max5.00 GHz<br>
+            <b>Cache:</b> 25 MB L3<br>
+            <b>TDP / Power:</b> 125 W base / 190 W MTP<br>
+            <b>Socket:</b> LGA 1700<br>
+            <b>Generación:</b> 12th Gen</p>
+            <hr>
+            <h3><i>Intel Core i7-13700k</i></h3>
+            <p><b>Cores / Threads:</b> 16(8p+8E) / 24<br>
+            <b>Base / Max Boost:</b> P:3.40 GHz / Max5.40 GHz / Max 5.40 GHz<br>
+            <b>Cache:</b> 30 MB L3<br>
+            <b>TDP / Power:</b> 125 W base / 253 W MTP<br>
+            <b>Socket:</b> LGA 1700<br>
+            <b>Generación:</b> 13th Gen</p>
+            <hr>
+            <h3><i>Intel Core i7-14700k</i></h3>
+            <p><b>Cores / Threads:</b> 14(6p+8E) / 20<br>
+            <b>Base / Max Boost:</b> P:3.50 GHz / Max5.10 GHz<br>
+            <b>Cache:</b> 24 MB L3<br>
+            <b>TDP / Power:</b> 125 W base / 181 W MTP<br>
+            <b>Socket:</b> LGA 1700<br>
+            <b>Generación:</b> 13th Gen</p>
+            <hr>
+            <h3><i>Intel Core i5-13900k</i></h3>
+            <p><b>Cores / Threads:</b> 24(8P+16E) / 32<br>
+            <b>Base / Max Boost:</b> P:3.00 GHz / Max5.80 GHz<br>
+            <b>Cache:</b> 36 MB L3<br>
+            <b>TDP / Power:</b> 125 W base / 253 W MTP<br>
+            <b>Socket:</b> LGA 1700<br>
+            <b>Generación:</b> 13th Gen</p>
+            <hr>
+            <h3><i>Intel Core i9-14900k</i></h3>
+            <p><b>Cores / Threads:</b> 24(8P+16E) / 32<br>
+            <b>Base / Max Boost:</b> P:3.20 GHz / Max6.80 GHz<br>
+            <b>Cache:</b> 36 MB L3<br>
+            <b>TDP / Power:</b> 125 W base / 253 W MTP<br>
+            <b>Socket:</b> LGA 1700<br>
+            <b>Generación:</b> 14th Gen</p>
+            <hr>
+            <h3><i>AMD Ryzen 5 5600</i></h3>
+            <p><b>Cores / Threads:</b> 6 / 12<br>
+            <b>Base / Max Boost:</b> P:3.50 GHz / Up to 4.4 GHz<br>
+            <b>Cache:</b> 36 MB (L2+L3) approx<br>
+            <b>TDP / Power:</b> 65W<br>
+            <b>Socket:</b> AM4<br>
+            <b>Generación:</b> Zen 3(5000 series)</p>
+            <hr>
+            <h3><i>AMD Ryzen 5 5600X</i></h3>
+            <p><b>Cores / Threads:</b> 6 / 12<br>
+            <b>Base / Max Boost:</b> 3.70 GHz / Up to 4.6 GHz<br>
+            <b>Cache:</b> 32-35 MB L3(35 MB reported)<br>
+            <b>TDP / Power:</b> 65W (box incluides cooler)<br>
+            <b>Socket:</b> AM4<br>
+            <b>Generación:</b> Zen 3(5000 series)</p>
+            <hr>
+            <h3><i>AMD Ryzen 5 7600</i></h3>
+            <p><b>Cores / Threads:</b> 6 / 12<br>
+            <b>Base / Max Boost:</b> 3.80 GHz / Up to 5.10 GHz<br>
+            <b>Cache:</b> 36 MB L3<br>
+            <b>TDP / Power:</b> 65W<br>
+            <b>Socket:</b> AM5<br>
+            <b>Generación:</b> Zen 4(7000 series)</p>
+            <hr>
+            <h3><i>AMD Ryzen 5 7600X</i></h3>
+            <p><b>Cores / Threads:</b> 6 / 12<br>
+            <b>Base / Max Boost:</b> 4.70 GHz / Up to 5.30 GHz<br>
+            <b>Cache:</b> 32 MB L3<br>
+            <b>TDP / Power:</b> 105W<br>
+            <b>Socket:</b> AM5<br>
+            <b>Generación:</b> Zen 4</p>
+            <hr>
+            <h3><i>AMD Ryzen 7 7700X</i></h3>
+            <p><b>Cores / Threads:</b> 8 / 16<br>
+            <b>Base / Max Boost:</b> 4.50 GHz / Up to 5.40 GHz<br>
+            <b>Cache:</b> 32 MB L3<br>
+            <b>TDP / Power:</b> 105W<br>
+            <b>Socket:</b> AM5<br>
+            <b>Generación:</b> Zen 4</p>
+            <hr>
+            <h3><i>AMD Ryzen 7 7800X3D</i></h3>
+            <p><b>Cores / Threads:</b> 8 / 16<br>
+            <b>Base / Max Boost:</b> 4.20 GHz / Up to 5.00 GHz<br>
+            <b>Cache:</b> 96 MB L3(3D V-Cache)<br>
+            <b>TDP / Power:</b> 120W<br>
+            <b>Socket:</b> AM5<br>
+            <b>Generación:</b> Zen 4(3D V-Cache)</p>
+            <hr>
+            <h3><i>AMD Ryzen 9 7900X</i></h3>
+            <p><b>Cores / Threads:</b> 12 / 24<br>
+            <b>Base / Max Boost:</b> 4.70 GHz / Up to 5.60 GHz<br>
+            <b>Cache:</b> 64 MB L3<br>
+            <b>TDP / Power:</b> 170W<br>
+            <b>Socket:</b> AM5<br>
+            <b>Generación:</b> Zen 4</p>
+            <hr>
+            <h3><i>AMD Ryzen 9 7950X</i></h3>
+            <p><b>Cores / Threads:</b> 16 / 32<br>
+            <b>Base / Max Boost:</b> 4.50 GHz / Up to 5.70 GHz<br>
+            <b>Cache:</b> 64 MB L3<br>
+            <b>TDP / Power:</b> 170W<br>
+            <b>Socket:</b> AM5<br>
+            <b>Generación:</b> Zen 4</p>
+            <hr>
+            <h3><i>AMD Ryzen 9 7950X3D</i></h3>
+            <p><b>Cores / Threads:</b> 16 / 32<br>
+            <b>Base / Max Boost:</b> 4.20-4.50 GHz / Up to 5.70 GHz(boost)<br>
+            <b>Cache:</b> 144 MB L3(incl. 3D V-Cache)<br>
+            <b>TDP / Power:</b> 120-170W (recommend high cooling)<br>
+            <b>Socket:</b> AM5<br>
+            <b>Generación:</b> Zen 4(3d V-Cache)</p>
+            <hr>
+            <h3><i>AMD Ryzen 7 5800X3D</i></h3>
+            <p><b>Cores / Threads:</b> 8 / 16<br>
+            <b>Base / Max Boost:</b> 3.40 GHz / Up to 4.5 GHz<br>
+            <b>Cache:</b> 96 MB L3(3D V-Cache)<br>
+            <b>TDP / Power:</b> 105W<br>
+            <b>Socket:</b> AM4<br>
+            <b>Generación:</b> Zen 3(3D V-Cache)</p>
+            </section><hr>
+
+
+             <!--DISEÑO DE EQUIPOS-->
+            <section id="diseño">
+               <h2><span class="coloracion">Diseño de Equipos</span></h2>
+                <ul>
+                  <h3><i>Subindice</i></h3>
+                  <li><a href="#d_1">Diseño de Equipos Intel</a></li>
+                  <li><a href="#d_2">Diseño de Equipos AMD</a></li>
+                </ul><hr>
+                <section id="d_1">
+                   <h3><i> Diseño de Equipos (Intel y AMD - Baja, Media y Alta Gama)</i></h3>
+                   <img src="25.jpg" alt="img25"><br><br><hr>
+
+                   <h4><i>Intel-Gama Baja</i></h4>
+                   <ul>
+                    <li>CPU: Intel Pentium Gold G6400</li>
+                    <li>Motherboard: ASUS Prime H510M-K</li>
+                    <li>RAM: 8 GB DDR4 2666 MHz</li>
+                    <li>Almacenamiento: SSD 240 GB SATA</li>
+                    <li>Fuente: 450W certificada</li>
+                    <li>Gabinete: Económico con ventilación básica</li>
+                    <li>Gráficos: Integrados (Intel UHD 610)</li>
+                   </ul><hr>
+
+                   <h4><i>Intel-Gama Media</i></h4>
+                   <ul>
+                    <li>CPU: Intel Core i5-12400F</li>
+                    <li>Motherboard: MSI B660M-A</li>
+                    <li>RAM: 16 GB DDR4 3200 MHz</li>
+                    <li>Almacenamiento: SSD NVMe 500 GB</li>
+                    <li>GPU: NVIDIA GTX 1650 / RX 6500 XT</li>
+                    <li>Fuente: 550W 80+ Bronze</li>
+                    <li>Gabinete: Mid Tower con ventiladores</li>
+                   </ul><hr>
+
+                   <h4><i>Intel-Gama Alta</i></h4>
+                   <ul>
+                    <li>CPU: Intel Core i7-13700K</li>
+                    <li>Motherboard: ASUS Z690 Prime</li>
+                    <li>RAM: 32 GB DDR5 5600 MHz</li>
+                    <li>RAM: 32 GB DDR5 5600 MHz</li>
+                    <li>Almacenamiento: SSD NVMe 1 TB</li>
+                    <li>GPU: NVIDIA RTX 4070 Super</li>
+                    <li>Fuente: 750W 80+ Gold</li>
+                    <li>Gabinete: ATX premium</li>
+                   </ul>
+                </section><hr>
+
+                <section id="d_2">
+                   <h3><i>Diseño de equipos AMD</i></h3>
+                   <img src="26.jpg" alt="img26"><br><br><hr>
+
+                   <h4><i>AMD-Gama Baja</i></h4>
+                   <ul>
+                    <li>CPU: AMD Athlon 3000G</li>
+                    <li>Motherboard: ASUS A320M-K</li>
+                    <li>RAM: 8 GB DDR4 2666 MHz</li>
+                    <li>Almacenamiento: SSD 240 GB</li>
+                    <li>Fuente: 450W certificada</li>
+                    <li>Gabinete: Económico</li>
+                    <li> Gráficos: Integrados Vega 3</li>
+                   </ul><hr>
+                   
+                   <h4><i>AMD-Gama Media</i></h4>
+                   <ul>
+                    <li>CPU: AMD Ryzen 5 5600</li>
+                    <li>Motherboard: MSI B550M Pro</li>
+                    <li>RAM: 16 GB DDR4 3200 MHz</li>
+                    <li>Almacenamiento: SSD NVMe 500 GB</li>
+                    <li>GPU: AMD RX 6600</li>
+                    <li>Fuente: 550W 80+ Bronze</li>
+                    <li>Gabinete: Mid Tower RGB</li>
+                   </ul><hr>
+ 
+                   <h4><i>AMD-Gama Alta</i></h4>
+                   <ul>
+                    <li>CPU: AMD Ryzen 7 7800X3D</li>
+                    <li>Motherboard: ASUS X670-P</li>
+                    <li>RAM: 32 GB DDR5 6000 MHz</li>
+                    <li>Almacenamiento: SSD NVMe 1 TB Gen4</li>
+                    <li>GPU: AMD RX 7900 XT</li>
+                    <li>Fuente: 850W 80+ Gold</li>
+                    <li>Gabinete: Premium</li>
+                   </ul>
+                </section>
+            </section><hr>
+
+
+             <!--COTIZACION DE EQUIPOS-->
+            <section id="cotizacion">
+               <h2><span class="coloracion">Cotizacion de Equipos</span></h2>
+               <h3><i>Diseños de Equipos(Intel y AMD-Baja, Media, Alta)</i></h3>
+                <ul>
+                  <h3><i>Subindice</i></h3>
+                  <li><a href="#c_1">Intel-Gama Baja</a></li>
+                  <li><a href="#c_2">AMD-Gama Media</a></li>
+                  <li><a href="#c_3">Intel-Gama Alta</a></li>
+                </ul><hr>
+              <section id="c_1">
+                <h4><i>Intel-Gama Baja</i></h4>
+                <img src="27.jpg" alt="img27"><br>
+                <img src="28.jpg" alt="img28"><br><br>
+
+                <table border="1" class="tabla">
+                <tr>
+                  <td>CPU: Intel Pentium Gold G6400</td>
+                  <td>$1,669.00</td>
+                </tr>
+                <tr>
+                  <td>Motherboard: ASUS Prime H510M-K</td>
+                  <td>$1,339.00</td>
+                </tr>
+                <tr>
+                  <td>RAM: 8 GB DDR4 2666 MHz</td>
+                  <td>$729.00</td>
+                </tr>
+                <tr>
+                  <td>Almacenamiento: SSD 240 GB SATA</td>
+                  <td>$387.00</td>
+                </tr>
+                <tr>
+                  <td>Fuente: 450W certificada</td>
+                  <td>$761.96</td>
+                </tr>
+                <tr>
+                  <td>Gabinete: Económico con ventilación básica</td>
+                  <td>$599.00</td>
+                </tr>
+                <tr>
+                  <th>Total:</th>
+                  <th>$5,484.96</th>
+                </tr>
+                </table>
+              </section><hr>
+
+              <section id="c_2">
+                <h4><i>AMD-Gama media</i></h4>
+                <img src="29.jpg" alt="img29"><br>
+                <img src="30.jpg" alt="img30"><br><br>
+
+                <table border="1" class="tabla">
+                <tr>
+                  <td>CPU: AMD Ryzen 5 5600</td>
+                  <td>$2,719.00</td>
+                </tr>
+                <tr>
+                  <td>Motherboard: MSI B550M Pro</td>
+                  <td>$1,779.00</td>
+                </tr>
+                <tr>
+                  <td>RAM: 16 GB DDR4 3200 MHz</td>
+                  <td>$1,349.00</td>
+                </tr>
+                <tr>
+                  <td>Almacenamiento: SSD NVMe 500 GB</td>
+                  <td>$779.00</td>
+                </tr>
+                <tr>
+                  <td>GPU: AMD RX 6600</td>
+                  <td>$4,499.00</td>
+                </tr>
+                <tr>
+                  <td>Fuente: 550W 80+ Bronze</td>
+                  <td>$869.00</td>
+                </tr>
+                <tr>
+                  <td>Gabinete: Mid Tower RGB</td>
+                  <td>$549.00</td>
+                </tr>
+                <tr>
+                  <th>Total:</th>
+                  <th>$12,543</th>
+                </tr>
+                </table>
+              </section><hr>
+              
+              <section id="c_3">
+                <h4><i>Intel-Gama Alta</i></h4>
+                <img src="31.jpg" alt="img31"><br>
+                <img src="32.jpg" alt="img32"><br><br>
+
+                <table border="1" class="tabla">
+                <tr>
+                  <td>CPU: Intel Core i7-13700K</td>
+                  <td>$9,257.31</td>
+                </tr>
+                <tr>
+                  <td>Motherboard: ASUS Z690 Prime</td>
+                  <td>$9,729.53</td>
+                </tr>
+                <tr>
+                  <td>RAM: 32 GB DDR5 5600 MHz</td>
+                  <td>$3,940.00</td>
+                </tr>
+                <tr>
+                  <td>Almacenamiento: SSD NVMe 1 TB</td>
+                  <td>$1,449.00</td>
+                </tr>
+                <tr>
+                  <td>GPU: NVIDIA RTX 4070 Super</td>
+                  <td>$19,189.00</td>
+                </tr>
+                <tr>
+                  <td>Fuente: 750W 80+ Gold</td>
+                  <td>$1,949.00</td>
+                </tr>
+                <tr>
+                  <td>Gabinete: ATX premium</td>
+                  <td>$1,849.00</td>
+                </tr>
+                <tr>
+                  <th>Total:</th>
+                  <th>$46,912.84</th>
+                </tr>
+                </table>
+              </section>
+            </section>
+        </main>
+    </div>
+    <footer>
+        <a href="#" class="inicio">Inicio</a>
+    </footer>
+</body>
+</html>

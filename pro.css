@@ -1,0 +1,114 @@
+body {
+    background: #0a1a2f;
+    font-family: sans-serif;
+    margin: 0;
+    color: #e8f9ff;
+    text-align: center;
+}
+
+header {
+    background: #006f9e;
+    color: white;
+    text-align: center;
+    text-shadow: 0 0 10px #4fd8ff;
+    padding: 30px;
+}
+
+/*nav*/
+ul{
+    background-color: #004466;
+    text-align: left;  
+    padding-left: 50px; 
+}
+
+nav ul {
+    margin: 0;
+    padding: 12px 0;
+    text-align: left;  
+    padding-left: 50px; 
+}
+
+nav ul a {
+    color: #e8f9ff;
+    font-weight: bold;
+}
+
+/*Contenedor*/
+main {
+    width: 80%;
+    background-color: #00293f;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px #4fd8ff;
+}
+
+main ul a{
+    color: #e8f9ff;
+    font-weight: bold;
+}
+
+.coloracion{    
+    color: #e8f9ff;
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+.decoracion{
+    text-decoration-color:#4fd8ff;
+    text-decoration-line: underline;
+    text-decoration-thickness: thin;
+}
+
+/*sección*/
+section {
+    color: #e8f9ff;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+/*imagen*/
+img {
+    width: 280px;
+    border: 4px solid #4fd8ff;
+    border-radius: 10px;
+    box-shadow: 0 0 15px #4fd8ff;
+}
+
+/*tablas*/
+.tabla{
+    margin: 20px auto;
+    background-color: #00293f; /* Fondo del contenedor (igual al MAIN) */
+    font-family: Arial, sans-serif;
+    border-collapse: separate;
+    border-spacing: 10px;
+    color: #e8f9ff; /* Texto en turquesa claro */
+}
+.tabla {
+    margin: 20px auto;
+    background-color: #00293f;
+    font-family: Arial, sans-serif;
+    border-collapse: separate;
+    border-spacing: 5px;
+    color: #e8f9ff;
+    border: 2px solid #4fd8ff; 
+}
+
+.tabla th{
+    background-color: #006f9e; 
+    color: white;
+    border-radius: 8px;
+}
+
+/*inicio*/
+.inicio{
+    position: fixed;
+    right: 50px;  
+    bottom: 50px;
+    background-color: #0586adc6;
+    font-family: Arial, sans-serif;
+    color: white;
+    padding: 12px;
+    border-radius: 100px;
+    width: 100px;
+}
